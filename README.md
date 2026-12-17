@@ -60,6 +60,8 @@ To update the station dataset run the `update_chihuahuan_USHCN()` function. You 
 
 See the `DESCRIPTION` file for details. A variety of packages are used.
 
+Note that a version of the `scPDSI` (self-correcting PDSI) R package is bundled here. This package was archived on CRAN, so this is the most up-to-date version available in the archive. If calculating the scPDSI metric this will need to be uncompressed first.
+
 ## Installation
 
 Install the GitHub version with `devtools`.
